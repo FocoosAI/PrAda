@@ -1,0 +1,14 @@
+_BASE_: ./fcclip_convnext_large_eval_ade20k.yaml
+
+MODEL:
+  MASK_FORMER:
+    TEST:
+      SEMANTIC_ON: False
+      INSTANCE_ON: True
+      PANOPTIC_ON: False
+
+INPUT:
+  DATASET_MAPPER_NAME: "seginw_lsj"
+
+DATASETS:
+  TEST: ("seginw_Airplane-Parts_val",)

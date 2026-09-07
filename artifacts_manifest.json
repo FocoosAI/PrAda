@@ -1,0 +1,3438 @@
+{
+  "artifacts": [
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_1prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "b2efc10f48012bb4d5bbd6518423ac5943b2f0c87c4108b347637c57628cc869",
+      "shape": [
+        224,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_1prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "1c5d07532aa9538a80392ef0e8f8e4876117b0cda4c323480e37e4e016bb0a93",
+      "shape": [
+        238,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_1prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "e20c395275312fb4763c50faf8108ffe9165bf3ed5566348353fa2571ce97b58",
+      "shape": [
+        224,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_1prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "57e9a1484d7616e36c88a78714d13955b2fa1e6edebe51cf4bcda583cf167b07",
+      "shape": [
+        231,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_1prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "b063d5bde123c977c7b43164700fe292264807e00a38d394ead62535516284fa",
+      "shape": [
+        234,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_2prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "bcae0ef25061c516e4168e1946c207f6ae7e3c1d08dea543199e42920dc4bbf7",
+      "shape": [
+        476,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_2prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "4e7693d6b819acf49f94672a2fa6e5232aa7f664d84a8c48d573bd1edb53cc92",
+      "shape": [
+        465,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_2prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "97e41008a85d657399b0fa3f45dfbb2f31ad2d92929e41252ea713d70a118625",
+      "shape": [
+        454,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_2prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "53e1ba74c707e6514fc63c5507bf557949909e1728abb0baf28c395ef3b2266b",
+      "shape": [
+        466,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_2prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "e4dd17cd4c4102763fce4da083dca18be594929c77e8f2b218ef4827609a8d97",
+      "shape": [
+        467,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "c75267fc4499d455ea39e2d22573cba4c4d17522de4772a7d5190fb568e13085",
+      "shape": [
+        1132,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "b68ebc646183e99e2f438bad48d2a19a0fa7d3789eccc773fca6bb45ec2866a6",
+      "shape": [
+        1159,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "6f74da24d9a97eeb072025e4f334f5b4eb4e29832fc1a41ad6d0a5a434ae2396",
+      "shape": [
+        1187,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "eca52194c6fd6ef98e5cf5b7c1cbbca15f412cc3fda1fa6be2666ed463f31f65",
+      "shape": [
+        1134,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "b195f112f380b2157d37298a60b9095ad124c2be8bfda6c6ddd271b5d2dabba3",
+      "shape": [
+        1173,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_10prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "daff597e6834cc692b7ed98c5173ba03e7571f08f2254ff4d84beb58e4ff0d18",
+      "shape": [
+        2303,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_10prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "fe2a47339ee8eb09fff35b4a1024b10d63d765764bd87b35e29e1006025e0d30",
+      "shape": [
+        2334,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_10prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "5b179fe56e0c6d943349638565e0b2118b00151f9ec4e536258362ada673147f",
+      "shape": [
+        2331,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_10prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "93cd7ef6582b14b12857609d1a4ee763f4ce19eeba7efa75d44138c9e5c43d0c",
+      "shape": [
+        2274,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_10prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "44132df180659157a6d4b7dd29c1d9b3361c2fe9d575c644a0b56c523ee621df",
+      "shape": [
+        2306,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_0_r50_maskembed.pth",
+      "seed": 0,
+      "sha256": "1cd0dec72d8633eba0740ff448338888be19552f54d155c4e95438f47955655c",
+      "shape": [
+        1142,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_1_r50_maskembed.pth",
+      "seed": 1,
+      "sha256": "01de87240e2e694d1d34087c3ffd2257ebcb196898c59d76b5a4450b7415f82a",
+      "shape": [
+        1173,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_2_r50_maskembed.pth",
+      "seed": 2,
+      "sha256": "c4c00e2c9e32c84b57fb48e37a06cc5768ad09eca141a695213c795c2e78cfd2",
+      "shape": [
+        1197,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_3_r50_maskembed.pth",
+      "seed": 3,
+      "sha256": "a2da538a940003ec6358685375bd9483c0e447d30d086ea64eb28efeb80a9de1",
+      "shape": [
+        1116,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "ade20k",
+      "classes": 150,
+      "dataset": null,
+      "file": "ade20k_5prompts_4_r50_maskembed.pth",
+      "seed": 4,
+      "sha256": "5b58998b8d00f0d2d142d89a92066820bab862cb5b95fc942803a423d13b8444",
+      "shape": [
+        1194,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_1prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "03da22dbea4287da445d07b33c289996988c6b1e2dde344718c8d344a955a9bc",
+      "shape": [
+        21,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_1prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "d82f16c0a27ddb14b636dc07134f02a009e883a4e72f21a7364aceb043496c8a",
+      "shape": [
+        38,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_1prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "9804881ca7e6513890db0453653bda9a0a71983435337fcbce96c835916264b9",
+      "shape": [
+        31,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_1prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "e7fd75dc8347ef22ef480bdd2608ad9ff3eca1f17f7db954ecec2285b8e6ca2f",
+      "shape": [
+        29,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_1prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "fa6d262f8ede555553e9447f65aaa7d6e56522b77aadfc4ad8d957709cac5418",
+      "shape": [
+        28,
+        256
+      ],
+      "shots": 1
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_2prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "37971321ad10bfcdd3469e0fec7a2ac5e244a00af456a44f4dd15b8d570fe8c4",
+      "shape": [
+        59,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_2prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "3ffd0a784deb67d8f80339e44463651cc3556302d3bf91279e19fc25bdcd4097",
+      "shape": [
+        77,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_2prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "a1d60dda50ea7c377a971817883c399eae04aeba230b509c4c8b1d6e62ef8161",
+      "shape": [
+        69,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_2prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "e74c38649cc23b4eaf7a8c8f068408e1dcc97a76f044a60b5e2e6b2ddaebb69d",
+      "shape": [
+        70,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_2prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "331697447c4223049a0fbe3a22f907be0c27ccf7672c0efa197cfd3793407f22",
+      "shape": [
+        64,
+        256
+      ],
+      "shots": 2
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "5349efd0ad992ded739e4b8db7a5c3b3fe56f58009538bf8f342770d727730f1",
+      "shape": [
+        161,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "900756234b33bd117f9a21feab8badf00a3d776ae841696bc7939d2be64e7630",
+      "shape": [
+        167,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "dc314140958e4abe8d154bf42a5099c6229da8b6c1412e7eb4717f66865de409",
+      "shape": [
+        182,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "6dc989da50be6d0755faa77df154a45e129c26f8e2112bc619cefe00e6c679c0",
+      "shape": [
+        159,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "0abc075dd8ed3b958c061b8f6c615cef5c5e5b0585ababcf1d1cd86b53184da7",
+      "shape": [
+        201,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_10prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "d43371ad8026ca360e5c03f0fadc3be37ed8dd4fd58c71a34a838e55182d5292",
+      "shape": [
+        378,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_10prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "ec822a8042d05dbf8c712916fbd149a2edb0fdd026b6b3bda1eefa7e45de2446",
+      "shape": [
+        323,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_10prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "a0dc5fb0dc18680c4e624ef65c9b4e3628eaf09b44bb5b8a6f17a57bf0f5c8fb",
+      "shape": [
+        353,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_10prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "c5e87a5f1a4e15a2c78afbaec5f9ec075cac444da84c84f1940df1914b8acde0",
+      "shape": [
+        385,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_10prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "8ba7bb5e1194e737d9ed4a4134ff0e47fb2872188e48559030c70327e27ec246",
+      "shape": [
+        399,
+        256
+      ],
+      "shots": 10
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_0_r50_maskembed.pth",
+      "seed": 0,
+      "sha256": "2511585ea44d6250ca6562250cff687422f30679c6dbc37dbc481666761f257b",
+      "shape": [
+        159,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_1_r50_maskembed.pth",
+      "seed": 1,
+      "sha256": "f7ce3af843b52c3d7889b02ac8789886f9df737e9a78533eeacdd5d8641fc21b",
+      "shape": [
+        167,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_2_r50_maskembed.pth",
+      "seed": 2,
+      "sha256": "7817a4cda82b2886a8df9ac6ec239b7cc1df7fa204c4f48aba2a493796a379db",
+      "shape": [
+        179,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_3_r50_maskembed.pth",
+      "seed": 3,
+      "sha256": "665f5581f0e102d8b68effc732b4f0c4dc973d76b93c642c0d3bfc853c9bd667",
+      "shape": [
+        161,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "cityscapes",
+      "classes": 19,
+      "dataset": null,
+      "file": "cityscapes_5prompts_4_r50_maskembed.pth",
+      "seed": 4,
+      "sha256": "1809728ebe9612a417352b0c12f6be918e0fc76f388449a1bbbe2bba03f48387",
+      "shape": [
+        202,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "e117c933a3f9a4872abb6b696cc21b63b0f7ad3bb4733100bae01550107cbb84",
+      "shape": [
+        511,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "62022e303406e4ebca7e8b12effe9de2975a151e4edc8569458657a15d06a993",
+      "shape": [
+        554,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "23db68c5457cb42e80e426419f2eeb4821199e2199a2d993512fbb56c6694142",
+      "shape": [
+        541,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "ba81aade93346f88d46a592c8e8f1942b07d497cbb5df5bee0af42054cfa1cfb",
+      "shape": [
+        551,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "0a2d8c066731daa20a68a017adad7a4781f174b04181ac3e1b72b0c8f3bd8668",
+      "shape": [
+        553,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_0_r50_maskembed.pth",
+      "seed": 0,
+      "sha256": "1678b561f0189ad19793f4615d14918d954c2fd647ed7d20fe16cf8bf1ab393a",
+      "shape": [
+        516,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_1_r50_maskembed.pth",
+      "seed": 1,
+      "sha256": "435362366fe63db71ea3eb87516c89d6f110cdabb692d9b570013ce32bc0e90c",
+      "shape": [
+        561,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_2_r50_maskembed.pth",
+      "seed": 2,
+      "sha256": "1f6eb5cbf20d3045468511d3dcfc86580dc905d3ba83ee1d19006a75d7d23d1c",
+      "shape": [
+        550,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_3_r50_maskembed.pth",
+      "seed": 3,
+      "sha256": "538fdb21c087121b8b36c953aa329d9a51f712dc60e1ff9d5798159244eac1ba",
+      "shape": [
+        580,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "r50",
+      "benchmark": "mapillary",
+      "classes": 65,
+      "dataset": null,
+      "file": "mapillary_vistas_5prompts_4_r50_maskembed.pth",
+      "seed": 4,
+      "sha256": "22ad89993ff11264833391d5f21def28248f37c4c46e3231aa1ddf4615f91907",
+      "shape": [
+        564,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Airplane-Parts",
+      "file": "seginw_Airplane-Parts_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "779220357402237dfa61f1b8ff4767a993b025f20b402655d8b339d577d1a560",
+      "shape": [
+        56,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Airplane-Parts",
+      "file": "seginw_Airplane-Parts_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "378b0c9dfb9e70dd5ec5eca36bfee775ca87e3f6815219498425dabbe359cf4c",
+      "shape": [
+        69,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Airplane-Parts",
+      "file": "seginw_Airplane-Parts_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "22b4c9628b122c1f3ac5340a99697ad4ddfca7e4b993ced8fdc553e387178ed2",
+      "shape": [
+        68,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Airplane-Parts",
+      "file": "seginw_Airplane-Parts_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "9f9e4079bbf4ad0d25b58140e3b37146cbb42e445be39a32d0e76807cace7367",
+      "shape": [
+        61,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Airplane-Parts",
+      "file": "seginw_Airplane-Parts_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "875a08c85456243b0068b8571980f2ae9c1c2d46367ab471d76be203e5766cff",
+      "shape": [
+        63,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 3,
+      "dataset": "Bottles",
+      "file": "seginw_Bottles_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "d294ef7647274f01d259f3284acb974f6d6673fc07046c0f2ac68891c755cd0f",
+      "shape": [
+        24,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 3,
+      "dataset": "Bottles",
+      "file": "seginw_Bottles_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "067574fd7316bd9a5de2a51eea4030d65d9003bddab809d53fd2625cae27ac0f",
+      "shape": [
+        19,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 3,
+      "dataset": "Bottles",
+      "file": "seginw_Bottles_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "e0784fe9a7bd47b896286003efbdfe644f6e46b4daa28571f676d84720a6d8d1",
+      "shape": [
+        26,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 3,
+      "dataset": "Bottles",
+      "file": "seginw_Bottles_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "f1d2e09d3e7e953677745da4f093528ce66c359d6e169911c3cc1dbaf414ad5c",
+      "shape": [
+        21,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 3,
+      "dataset": "Bottles",
+      "file": "seginw_Bottles_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "131eda83fbfa57f0137753bf6c2e208887b96fd35b2f044958ac9ca2a183e775",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Brain-Tumor",
+      "file": "seginw_Brain-Tumor_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "9b8be91bb9ce73434bbb8d4fd8efb381076d0658c22ba0f6f384ccf33beacc39",
+      "shape": [
+        6,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Brain-Tumor",
+      "file": "seginw_Brain-Tumor_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "120d56898af23d4906c7b0618bf632eb84640ff658bd4e80f3f0f45a426013e3",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Brain-Tumor",
+      "file": "seginw_Brain-Tumor_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "51ff1a2d19efc3f250625147d8fbf5f5b2cd0d7d5db4d169f8eea90732bb89d2",
+      "shape": [
+        6,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Brain-Tumor",
+      "file": "seginw_Brain-Tumor_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "91cba2225dace5ca2fb066528966031d15af6658c3920302173de66b83980024",
+      "shape": [
+        7,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Brain-Tumor",
+      "file": "seginw_Brain-Tumor_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "fca61593bd06b83e8190d6605ada05ea80cc2d7f1e6047686258b178b83425cc",
+      "shape": [
+        6,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Chicken",
+      "file": "seginw_Chicken_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "0125a7a49e4be58f61af6d446cef0871d1a4722475253026e04f8418f4a7a39c",
+      "shape": [
+        116,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Chicken",
+      "file": "seginw_Chicken_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "a75c1a52f581058f6d8c82f7d3687c3854f478b85a94fdd43733809ff44ee428",
+      "shape": [
+        113,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Chicken",
+      "file": "seginw_Chicken_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "a0980531f56ed57633ee3cae3fec006611afc2a74ab092abc7ed30e0622ff2c7",
+      "shape": [
+        110,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Chicken",
+      "file": "seginw_Chicken_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "fb0d75537e90ddccfc2f674ccae6c1f723bd04a175f3aaa9658065aa3a9bf38b",
+      "shape": [
+        83,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Chicken",
+      "file": "seginw_Chicken_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "aa97304739746f8881d9dc51207fbf100b44e9c84cb60cc50ea21460eea7361d",
+      "shape": [
+        94,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Cows",
+      "file": "seginw_Cows_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "5f2a378e12ede1c6f18a6e34349a4c4c2c2379036589ef369ac8f58dc2c1ef54",
+      "shape": [
+        24,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Cows",
+      "file": "seginw_Cows_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "2adf6548d2caac7b18214657a67319eb07dc4cf5a58bc2f0d67f56645c19849b",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Cows",
+      "file": "seginw_Cows_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "b288f7c5a225b30bdce74bfe5ab5e4b8f6e5022725a7021dd420b45d74195713",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Cows",
+      "file": "seginw_Cows_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "5ab5a3c1acb0237a004de6ffb3802702711f3a1905dc84423ce241b9f295590d",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Cows",
+      "file": "seginw_Cows_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "c25a476cefecd3707bbe3a2a76f874c2380a905ee3bfbdc302caf86d957e913e",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Electric-Shaver",
+      "file": "seginw_Electric-Shaver_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "6f518fe4f1c8bda629d70a01bf19e4e2539b12c9ecd3fa369ba3e39703dcb52e",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Electric-Shaver",
+      "file": "seginw_Electric-Shaver_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "f9dfc2d1c9aeba23f32b6155ee9558551406ee6c5ab9c0c683f946589a16726a",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Electric-Shaver",
+      "file": "seginw_Electric-Shaver_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "7d939ea4d7f32e3c8883f09b14b123c6729a5f7ec176fd08441c1a6255722823",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Electric-Shaver",
+      "file": "seginw_Electric-Shaver_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "976b93f29af94389200e3040680919020219e481ae0c27209872147fdaf771d5",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Electric-Shaver",
+      "file": "seginw_Electric-Shaver_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "74f552ab734611a23cb2f99aba32a15691a0597416dafa3895601f080c66437c",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Elephants",
+      "file": "seginw_Elephants_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "ed5f4e8023f3a45f5950243501da0e6d494b84e2d65d16f72f07cc915c3130c1",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Elephants",
+      "file": "seginw_Elephants_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "7d9aa815852e1614e07ed775d56e69fb77aff7d75d013d60592accf62b09b75d",
+      "shape": [
+        8,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Elephants",
+      "file": "seginw_Elephants_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "791673ebf84d6ce34341fbc4d2418ced0d5fda18df0fc875587d46496d321671",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Elephants",
+      "file": "seginw_Elephants_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "7819c98101872aaee73e53ea0648818cda6046a0703753bb31cad3947e0f104c",
+      "shape": [
+        8,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Elephants",
+      "file": "seginw_Elephants_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "deeec1bfc5bef808862b5cb0071596f622556c8f91e717e22125a793ced755ca",
+      "shape": [
+        13,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Fruits",
+      "file": "seginw_Fruits_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "a6846b01c76e4d2951316370825ae83d9168326674bdf28c2b356741c20d49f1",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Fruits",
+      "file": "seginw_Fruits_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "82f0b73dd04685697c7a2ecd863236e30956c90eca2ecaaa8c2833b8d5f0ec81",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Fruits",
+      "file": "seginw_Fruits_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "8dd491a537f0391ae073d469d631e3c5199d2841100f56286cd0293f3246c0df",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Fruits",
+      "file": "seginw_Fruits_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "f836c2f544824f84175d3f01f6f27d686408cc7d0afb2f1dd824356c8d2a4bc6",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 5,
+      "dataset": "Fruits",
+      "file": "seginw_Fruits_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "8d5ad6b216b64a183a18c81a700bf2f39fba2970f277afa33553f13834f495b3",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "Garbage",
+      "file": "seginw_Garbage_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "578bf834cf8423f31b2ecc51f9027a21e0891fb3007c6eee1e7df8e31b956b12",
+      "shape": [
+        26,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "Garbage",
+      "file": "seginw_Garbage_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "181725389bead8c0af28c7705f966a17a7d076c77939217d9c7b7be4a5bcd40f",
+      "shape": [
+        27,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "Garbage",
+      "file": "seginw_Garbage_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "808b5a62c83af5ff35132e05e9a0949a54b96518f51b73c1d13bd877c014eb22",
+      "shape": [
+        29,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "Garbage",
+      "file": "seginw_Garbage_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "e05a859623c52ef4f8157eda7308bd631429cd46358dee7afe2755d6282819b3",
+      "shape": [
+        29,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "Garbage",
+      "file": "seginw_Garbage_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "10774d95f8a064672bbf1496518d81c4ffa272a8dcfad36355b9b0ff69ef0afc",
+      "shape": [
+        24,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Ginger-Garlic",
+      "file": "seginw_Ginger-Garlic_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "7fa6079145c221b55843525afc9fc260a010a93b616b799205b661683a35163c",
+      "shape": [
+        17,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Ginger-Garlic",
+      "file": "seginw_Ginger-Garlic_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "a07214d9aa68a2830f913fe631b2e38083c687790b13ca729e736a7f0edabd1b",
+      "shape": [
+        18,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Ginger-Garlic",
+      "file": "seginw_Ginger-Garlic_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "5f832969668a557e98f87e02f9015a7cee86f56363f250ce1744d24e384581c1",
+      "shape": [
+        19,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Ginger-Garlic",
+      "file": "seginw_Ginger-Garlic_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "78fcf816a3d10146d0e0e98d275af59d2628bf541834e5f90905bf6ca605db3c",
+      "shape": [
+        17,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Ginger-Garlic",
+      "file": "seginw_Ginger-Garlic_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "c6314e992d525d63cc0b77a1e5f935d3a87443a9402f0169630b7fb36adb5e13",
+      "shape": [
+        17,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Hand",
+      "file": "seginw_Hand_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "b2895975ef308d9d1b44632525145db15f042c6352dc718af687f591f3178194",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Hand",
+      "file": "seginw_Hand_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "072659a60c5900f1f76568b8fb301591ab34506e1a49ff066854b0d53c753b1d",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Hand",
+      "file": "seginw_Hand_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "8f768f626bc6010c1b4a7eb7a08e7648e671b8972bd1e7ce28394f87acb1791c",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Hand",
+      "file": "seginw_Hand_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "202e572be997a45cece93ddaab5d106f564b742d44f46d3e502d0ed42fd9071d",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Hand",
+      "file": "seginw_Hand_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "fea3af3aee7eea09d4b7fa79ecbe408b74a0974855a74a8a2865aac3e4409073",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Hand-Metal",
+      "file": "seginw_Hand-Metal_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "48560becd521ef5fad0abccd96861afbc67e861b2e4b3124e8671756983b5cd5",
+      "shape": [
+        13,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Hand-Metal",
+      "file": "seginw_Hand-Metal_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "d17b2e52fd7bef3ea76d6d2f12587003968aeacc41edf372de3391a2347e6e54",
+      "shape": [
+        11,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Hand-Metal",
+      "file": "seginw_Hand-Metal_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "76eb94ac5849f5330089964d218f416bf368662ea4d4b11e4155aef38f6afd4a",
+      "shape": [
+        13,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Hand-Metal",
+      "file": "seginw_Hand-Metal_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "7b575f5c4a627b43ba3dca51407f736cabe3056964cce59526efbe27a9570ed6",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Hand-Metal",
+      "file": "seginw_Hand-Metal_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "3656351185c1ecf0715add6e7e8b2a2a13c4986f4c2257d28b1feff1cb4339d3",
+      "shape": [
+        11,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 12,
+      "dataset": "House-Parts",
+      "file": "seginw_House-Parts_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "969fa52025489ebac5522c73548362d103ad68d49167a4f4ff665c140c338341",
+      "shape": [
+        120,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 12,
+      "dataset": "House-Parts",
+      "file": "seginw_House-Parts_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "ce3dd0865fd4a254a5015881e9e37224e0865040c1769fac0bc07c3255308403",
+      "shape": [
+        109,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 12,
+      "dataset": "House-Parts",
+      "file": "seginw_House-Parts_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "fe75fbaceb555ea0a950ac2e7364d69fd43170d8959af208df890790a9b63390",
+      "shape": [
+        116,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 12,
+      "dataset": "House-Parts",
+      "file": "seginw_House-Parts_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "a535dbcf565ee35c874e258133170430af821d1d404fd0c374950844d8181995",
+      "shape": [
+        103,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 12,
+      "dataset": "House-Parts",
+      "file": "seginw_House-Parts_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "dcb55ecb95f66550bab8adccc0d2a29e947c6804e0508fb79092a3571bd146a9",
+      "shape": [
+        101,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "HouseHold-Items",
+      "file": "seginw_HouseHold-Items_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "51aa34f8ba331b017f41f65b7281e60d70df04ddcad4680597b55bdb556f2288",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "HouseHold-Items",
+      "file": "seginw_HouseHold-Items_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "b86d6279157330ac6ce23153149cf71828be56b220a37f60f576ba931a4f4fc2",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "HouseHold-Items",
+      "file": "seginw_HouseHold-Items_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "b4cd0e93f77b18114fe06e81ec88446985b5779cba11ca99647db6f280ac1003",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "HouseHold-Items",
+      "file": "seginw_HouseHold-Items_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "fc53dfcf2fce9bf656062057f6de0d97c08e69a263b8c805832db1fd967eb080",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 4,
+      "dataset": "HouseHold-Items",
+      "file": "seginw_HouseHold-Items_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "92e86abf2e4fdbac72fb4beffea76b5fe7d795145708707a4ae903e2210f26d9",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Nutterfly-Squireel",
+      "file": "seginw_Nutterfly-Squireel_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "27573170957857fd92b5e0b999c65390fe32bfa02eed3fdf4d2c1fef19ffaf5e",
+      "shape": [
+        11,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Nutterfly-Squireel",
+      "file": "seginw_Nutterfly-Squireel_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "ac7c8d1cf0638f7272ed824647605d2ea90f48c8f1e3e09ab1d3e2fae99adc55",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Nutterfly-Squireel",
+      "file": "seginw_Nutterfly-Squireel_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "ad9e8bab1c6fe5c32f09aad18e67a78ec06efab249550fc8e1a58a2fcba41b51",
+      "shape": [
+        11,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Nutterfly-Squireel",
+      "file": "seginw_Nutterfly-Squireel_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "0c2393ea9cc5a8ed13f07a6fc34915f598ad77a61fe1b2f9b6b2b47f1fcb0733",
+      "shape": [
+        12,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Nutterfly-Squireel",
+      "file": "seginw_Nutterfly-Squireel_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "1ce220dde0c975ca3f6525d3cc8694330be8762c089c14601e407f290a51414b",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Phones",
+      "file": "seginw_Phones_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "a2728b6aadfba94ebbe43cff7fcfe0dbc75bd8bec36580d1aa668cc7550d1c67",
+      "shape": [
+        18,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Phones",
+      "file": "seginw_Phones_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "d2ffe348fe795d7f50e311f18fd5a37d16b696a66367dc5024da6cd130cb5ffb",
+      "shape": [
+        17,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Phones",
+      "file": "seginw_Phones_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "6037555b8df335cbca8fd5300e95ba9928346354ad08602a71ec5b829f8a69a8",
+      "shape": [
+        21,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Phones",
+      "file": "seginw_Phones_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "5647dbfb4fafe2ddfbd05a24e9048b1413b6be09792ea918dd0c2c756e7c0734",
+      "shape": [
+        19,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Phones",
+      "file": "seginw_Phones_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "9a4c35b4397ad83cd072f2009fe5af674d1ea6baa13bac8d8b904e191f254545",
+      "shape": [
+        18,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Poles",
+      "file": "seginw_Poles_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "e2de3c3476e42218cb869d1d67b199927c853afb8e046fa16b91fa2b8bbdf611",
+      "shape": [
+        14,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Poles",
+      "file": "seginw_Poles_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "33a951265dcb982506298d9091874344b4fd6c2eb3fd43b5f859a460b405aab1",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Poles",
+      "file": "seginw_Poles_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "4783269fd76dc2f53356c6a01f39b1a446d94b0e00f57d666486f7b46d8a7085",
+      "shape": [
+        8,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Poles",
+      "file": "seginw_Poles_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "1e3f9ee92e8b01c00f4a5ede95e5ddc17235f4b3388830091a2e9e6f9b5b5d1d",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Poles",
+      "file": "seginw_Poles_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "10c25d1fd256614af3d7102ccd1a1af4e1cf5b6ca0b09191de8e36f79ab8fa5d",
+      "shape": [
+        8,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Puppies",
+      "file": "seginw_Puppies_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "d57faf7f5a0ff45e432b2cd52969affb9bbd2749541e747c2ea75a2eb1c7814c",
+      "shape": [
+        11,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Puppies",
+      "file": "seginw_Puppies_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "e5f6829eb4b818470ecabe8048b5011fb449121a2d72adbabf3e3c4a86b4f2d1",
+      "shape": [
+        8,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Puppies",
+      "file": "seginw_Puppies_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "d56a9ce17769cee0516294c01693e218f65bcce8a7601bc43f9a88a92fee46ec",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Puppies",
+      "file": "seginw_Puppies_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "c79a6f841f8e297480b61f9841c97af7b3c0055d9232dc6d6d2e3739e93f6f96",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Puppies",
+      "file": "seginw_Puppies_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "bf2a3b046e8f07e643f23ede2bc802dab5613d363b438fd8884e877548412603",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Rail",
+      "file": "seginw_Rail_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "c66c5814be213a2eb0959fc01b15d07150714ab253dee9d53e40f84cc8cf11ce",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Rail",
+      "file": "seginw_Rail_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "166d4b82ce3dc96bcc20fd14ee722aa859d443671bdd629d2d2cd5848bd58842",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Rail",
+      "file": "seginw_Rail_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "509c72e8a795e394655158827d06e617a1d46c51e05c58142be3db9705dfe931",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Rail",
+      "file": "seginw_Rail_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "b0f56bc42a27228c649d55da21aaa603b76b477e9d5065d6b84cb593dbb791e5",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Rail",
+      "file": "seginw_Rail_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "869541d701c0a4f65e81b30a20dacad7005397bc1ec900166b444bcf4d6e1fc7",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Salmon-Fillet",
+      "file": "seginw_Salmon-Fillet_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "b34b996b6bfdf3062a077b2573a7cda0ad4e1d07ea1ff138e4127f6c96794e73",
+      "shape": [
+        5,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Salmon-Fillet",
+      "file": "seginw_Salmon-Fillet_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "6b0932b08579e7b40143b1ef3a05f58a15c0ef13283d6f85e1ca2ca1a65e4bd1",
+      "shape": [
+        7,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Salmon-Fillet",
+      "file": "seginw_Salmon-Fillet_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "6423f7a938e23cb87a8aaeba82393a3b84ea55f377d473647ca927f46edc1d7e",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Salmon-Fillet",
+      "file": "seginw_Salmon-Fillet_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "8b169def14ded6152fb36dd4c1e89092c69ad10aa1189432113bd7cc20dbdeec",
+      "shape": [
+        7,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Salmon-Fillet",
+      "file": "seginw_Salmon-Fillet_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "5c01352ea913c2fb501bae44a853aa2d1904d199aa6121e5726c455c93937d7f",
+      "shape": [
+        9,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Strawberry",
+      "file": "seginw_Strawberry_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "2ee31c8c2bcd89f878f5725829a40204f46cc355511e63a4ca5b95137512eafc",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Strawberry",
+      "file": "seginw_Strawberry_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "fa1d17f0cbdcbeb99d654b2b4aec88881b1f6b8535f495d6d80e3fb259028a20",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Strawberry",
+      "file": "seginw_Strawberry_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "685e384b9b048db8c2412fc1120e792f69cef67c37e6e64c35c84887ede10f97",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Strawberry",
+      "file": "seginw_Strawberry_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "2b17aab1550abb39ff01e08535fdbedb79456327f8ed17ba65f4bc6da7a05509",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 2,
+      "dataset": "Strawberry",
+      "file": "seginw_Strawberry_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "cc25ab3da48023af998eede892b10e91124f8c03807001c583d1e24df0efa007",
+      "shape": [
+        10,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Tablets",
+      "file": "seginw_Tablets_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "a6db5e81fe23b64c12d6a4b8995ede9f513ea0a2de1036f1479c1abe0b58d290",
+      "shape": [
+        16,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Tablets",
+      "file": "seginw_Tablets_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "096625e240444bbf0ac2bad7ec4847d2722dcf41a9eda8daf16517b98aa58466",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Tablets",
+      "file": "seginw_Tablets_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "7534308fe82fe5c94d8e6028a03972eb1930f541e71266a5e7ab29b52d8cc45b",
+      "shape": [
+        13,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Tablets",
+      "file": "seginw_Tablets_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "df0267bab07fc8710d3d34332b5de4783f755dabc29152c29bcb34666df12529",
+      "shape": [
+        24,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Tablets",
+      "file": "seginw_Tablets_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "bc21a302067e6bd0642597186bb38dfeeef96d52901fee947b46aaa9e0eba321",
+      "shape": [
+        20,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 8,
+      "dataset": "Toolkits",
+      "file": "seginw_Toolkits_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "007a16a6fd3c67df107e22394f4d4a3782de8465ccdc47bef7eaeb24cf8ae954",
+      "shape": [
+        37,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 8,
+      "dataset": "Toolkits",
+      "file": "seginw_Toolkits_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "71dcfdfbd604e0b4a0384159822382b068bff8bdc6f9fc9c67e2f6cfdfa195dc",
+      "shape": [
+        37,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 8,
+      "dataset": "Toolkits",
+      "file": "seginw_Toolkits_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "248cbbeaa38078dc7f724a402418c95e342e9ce3ed9137ca7222c451ec61f613",
+      "shape": [
+        37,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 8,
+      "dataset": "Toolkits",
+      "file": "seginw_Toolkits_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "d144183e2684da0a56ac01eac045af6af0d750820c506d7d79d5f23f7f20e16e",
+      "shape": [
+        37,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 8,
+      "dataset": "Toolkits",
+      "file": "seginw_Toolkits_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "336cc77909e2baf8860b00852a3f3bf9954518b4289b0e08328298e62b67d7f7",
+      "shape": [
+        37,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 22,
+      "dataset": "Trash",
+      "file": "seginw_Trash_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "618cfb1278d0a9a93c3d039f1083da11b8fb643e50f93e873c6fad69810e0c97",
+      "shape": [
+        164,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 22,
+      "dataset": "Trash",
+      "file": "seginw_Trash_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "75ae20eee20e487939d1cead86063338ac08a9df3976cdb4fce5e5208eb598c0",
+      "shape": [
+        180,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 22,
+      "dataset": "Trash",
+      "file": "seginw_Trash_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "297e87922432592db00c354efdf7c3bd0356a3792cd36917e0f33d36e7db8a9f",
+      "shape": [
+        178,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 22,
+      "dataset": "Trash",
+      "file": "seginw_Trash_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "4c776fe632f76b2fb55c17f20a219cba308409439c44b973986c04e65dbf50f8",
+      "shape": [
+        219,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 22,
+      "dataset": "Trash",
+      "file": "seginw_Trash_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "fcd357c6f12fe5c8333ba44865cff74fff766d58b7e8f010648b7828cd5a9cd6",
+      "shape": [
+        165,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Watermelon",
+      "file": "seginw_Watermelon_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "d3e73e670f14fd24fc3232c4bf0a997eaf635416954c6dcde083306ebf566c6d",
+      "shape": [
+        26,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Watermelon",
+      "file": "seginw_Watermelon_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "2a8541886a646d80e8c08ade05d44210ab1a3885df167f13af0fd607b55dbfa8",
+      "shape": [
+        12,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Watermelon",
+      "file": "seginw_Watermelon_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "1b51c38044b2a47fbaee30b9094cbda724f8c775f6203aff4d30e4d115a07134",
+      "shape": [
+        15,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Watermelon",
+      "file": "seginw_Watermelon_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "b63a49597c08d030cf8c37d0c358c90c9efab84422a7b047849846287f352e71",
+      "shape": [
+        19,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "seginw",
+      "classes": 1,
+      "dataset": "Watermelon",
+      "file": "seginw_Watermelon_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "57a261ba63fbdaccd51ea8cfe6914cd4a13da6d1da38d15e9946943dd22025f8",
+      "shape": [
+        23,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "House-Parts",
+      "file": "sot_House-Parts_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "634045b10c1cfa5675440024901d8e3c0eb6dcfad1aa0b80db05b8d07e9c7b5c",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "House-Parts",
+      "file": "sot_House-Parts_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "6444149537564d3be41845b642e2121d6a554b52390a659db0f1476d658f1ff5",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "House-Parts",
+      "file": "sot_House-Parts_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "c45d5e27f523ba17413b1c23855818fa414b7a4887d5b422f906076ff8cf50df",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "House-Parts",
+      "file": "sot_House-Parts_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "9f148558a6b17a937fd7a48b565ea8f171c067f8c296b05522b43368807e153e",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "House-Parts",
+      "file": "sot_House-Parts_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "7b96c4f8f00f136f56adcc4a003fc44f8899157331e2ec1743fa43bbff02392f",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Rural",
+      "file": "sot_LoveDA-Rural_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "0e880fc1a4e5433ef71ae3b233ed3856d7366c147111eca28283f370733f22cb",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Rural",
+      "file": "sot_LoveDA-Rural_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "44eced1c2e1ecb64257a403e8ec7c04caf5a02caedc496315e4123a487cf9390",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Rural",
+      "file": "sot_LoveDA-Rural_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "a2ce8113e4c5aa5aa3ff43d935c1d470541534440857d90440ab796ba794ffb1",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Rural",
+      "file": "sot_LoveDA-Rural_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "164cbe554ce3d12a42e9cf0ae3a803044c3509100ee66bc35d89045894638564",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Rural",
+      "file": "sot_LoveDA-Rural_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "538efe0a2fd969520958a751e22667400602721e68bb79aab8524657e75b61eb",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Urban",
+      "file": "sot_LoveDA-Urban_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "72bf4ea9fc38236a162d7eb1a3b4f09424b35a0dc8a5cf77076b9dd8aa7438d8",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Urban",
+      "file": "sot_LoveDA-Urban_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "e6ce57bd064355be567f6341fae9a5ea71091a0d6fdd8af9f0dc825ba7bb013e",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Urban",
+      "file": "sot_LoveDA-Urban_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "4d244779d3c4deaca8eb38b7a06a03fa7d23751902a5e676efe4f6803ddda08d",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Urban",
+      "file": "sot_LoveDA-Urban_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "80bd178b424652cce296b92c85ce5a1679aadd3dc58b9864466c2bb441091289",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 7,
+      "dataset": "LoveDA-Urban",
+      "file": "sot_LoveDA-Urban_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "340ab73d9ff80ac3dde3e91d1ce4f2134e33f465fcac6fdabd883afe4ca761aa",
+      "shape": [
+        35,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 19,
+      "dataset": "MHPv1",
+      "file": "sot_MHPv1_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "9488388d331ac4083628dfbef14d8cfb8c1d48aeb48628067c2e4ec756845457",
+      "shape": [
+        95,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 19,
+      "dataset": "MHPv1",
+      "file": "sot_MHPv1_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "d19faafe5a83bf29e97dc3be2f4e5e66f5fe974d78aaa8d7452231019015efc9",
+      "shape": [
+        95,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 19,
+      "dataset": "MHPv1",
+      "file": "sot_MHPv1_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "8d3072e33c1c1fa8b9b6b2f80986f07361f4893205a0d130ae1b4725bd55e080",
+      "shape": [
+        95,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 19,
+      "dataset": "MHPv1",
+      "file": "sot_MHPv1_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "79b712568277c1d50c2a83029daff132db4387498b59d3afd558d22b401045c1",
+      "shape": [
+        95,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 19,
+      "dataset": "MHPv1",
+      "file": "sot_MHPv1_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "6f26378e8e8753ee979ab515394bc9f5b871b07874a47ad6799f92455adb2acb",
+      "shape": [
+        95,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "PIDray",
+      "file": "sot_PIDray_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "fd22f12be9eef6b7be75a06918cb9f1a5f9751045828e87e83fe32b4b00bb4fe",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "PIDray",
+      "file": "sot_PIDray_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "37783555e8f23bd38d714196ddcf8ab6e37222f5eebf3be5f6c22b4c53902cd1",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "PIDray",
+      "file": "sot_PIDray_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "a01f3e75ad3e4296a8bfe44e16e4641ffb061b1f8df4bbe53da0c1b0d8d4ac0c",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "PIDray",
+      "file": "sot_PIDray_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "65423b0cb6f739683b01b6490be6cfbfe63300f246c1fb887ffc1b091cba911b",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 13,
+      "dataset": "PIDray",
+      "file": "sot_PIDray_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "1ad378eeb54c1153f2cf037375501116bba80b88d31f79f1fe146b89ccad8247",
+      "shape": [
+        65,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 6,
+      "dataset": "Pizza",
+      "file": "sot_Pizza_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "32df885d6b4a8515f23987f32221f27e305d11abe8dc7e75ff8ae3390da3a0d8",
+      "shape": [
+        30,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 6,
+      "dataset": "Pizza",
+      "file": "sot_Pizza_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "dee5654fe46a072ad71b0f1a8e9778ede8a128d3a49744e9c1647253db4e80e9",
+      "shape": [
+        30,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 6,
+      "dataset": "Pizza",
+      "file": "sot_Pizza_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "e2693c3ba5157c0ddb0ca168b2b0a5492dfad825d98f099f82b10b3376509da7",
+      "shape": [
+        30,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 6,
+      "dataset": "Pizza",
+      "file": "sot_Pizza_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "70d848d6e490ec24f7bad3873eb1801b2c7777f19bf32c53f515ae64238d36a0",
+      "shape": [
+        30,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 6,
+      "dataset": "Pizza",
+      "file": "sot_Pizza_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "0796d74a09651caf090837eddb489f7283309f588b0860f5050e070737058eb7",
+      "shape": [
+        30,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 9,
+      "dataset": "Toolkits",
+      "file": "sot_Toolkits_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "9a6ff85e5243612280fa68d976e1f41ccb7c8df9df4120ef31b3c2186c17c278",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 9,
+      "dataset": "Toolkits",
+      "file": "sot_Toolkits_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "b195a256a1babae74dfcb404a7e3e544a3ac8020c2210ce3f0a15265851a76b7",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 9,
+      "dataset": "Toolkits",
+      "file": "sot_Toolkits_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "26d6cf936cac476bd5828b04adeea1cf96b29ee7c55bb62e5dea6ddb40359b31",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 9,
+      "dataset": "Toolkits",
+      "file": "sot_Toolkits_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "d46578a77547581112e4f0f0c51d6c8cdf382baf4ed9289958da41eb3f283553",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 9,
+      "dataset": "Toolkits",
+      "file": "sot_Toolkits_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "5db1f3ea85a1516c8d6665ee6b126016eecf921ff58fed7130e157962b2c808a",
+      "shape": [
+        42,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 23,
+      "dataset": "Trash",
+      "file": "sot_Trash_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "4eec1b194918533b6a4626a04b1b12d7b8ae97827f446d06d384b907e3be6987",
+      "shape": [
+        111,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 23,
+      "dataset": "Trash",
+      "file": "sot_Trash_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "2e212610f970e5275a333dd2bf150d00fd669221ba78ea22f448368126d059a7",
+      "shape": [
+        111,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 23,
+      "dataset": "Trash",
+      "file": "sot_Trash_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "855484db1e066afcb93693f30647ebe9e766190257b3a345e2618f602bef1bd9",
+      "shape": [
+        111,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 23,
+      "dataset": "Trash",
+      "file": "sot_Trash_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "df6d2df0c68f53cbe9f938ac96852208eaf1cb5cf945730d64e013c999990aa9",
+      "shape": [
+        111,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 23,
+      "dataset": "Trash",
+      "file": "sot_Trash_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "42223d5b78ad4f562e5f7135e392071d00eb9e3c3f963779eda10ee01f8e9190",
+      "shape": [
+        111,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 103,
+      "dataset": "UECFOOD",
+      "file": "sot_UECFOOD_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "45971555e1653273a438c89e3de1371e174188e3f0d5b99610ebfc6882a5e283",
+      "shape": [
+        515,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 103,
+      "dataset": "UECFOOD",
+      "file": "sot_UECFOOD_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "7cd4656b390ae97191129606bbc554dbc54da2f439c36f88729e7917a87b61f6",
+      "shape": [
+        515,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 103,
+      "dataset": "UECFOOD",
+      "file": "sot_UECFOOD_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "53e652922c879fafb87b0296a0f801a29d3cf4ca96d822096aff475051e72a5f",
+      "shape": [
+        515,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 103,
+      "dataset": "UECFOOD",
+      "file": "sot_UECFOOD_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "ba4b742f5a245ac9fbaba4cf9edb0c5966ffeced3ba8cd492a3d545a1a0dbc57",
+      "shape": [
+        515,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 103,
+      "dataset": "UECFOOD",
+      "file": "sot_UECFOOD_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "6ae381b33e689e76a61c85b2eb72cea4365972f1e25efcc70a12c258c981408a",
+      "shape": [
+        515,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 21,
+      "dataset": "VOCdevkit",
+      "file": "sot_VOCdevkit_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "1f8b4aff3482d492a3b861686a790452f0edd0d537fa2c116761fe16f24129c4",
+      "shape": [
+        105,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 21,
+      "dataset": "VOCdevkit",
+      "file": "sot_VOCdevkit_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "2915fb07634707b45bebcdb55a88813badc927eba66ee22d66f8cfad2fd01404",
+      "shape": [
+        105,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 21,
+      "dataset": "VOCdevkit",
+      "file": "sot_VOCdevkit_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "56f6c0f14c56e903643862980d64cd40127116d54d3930202eb6d9023f32417f",
+      "shape": [
+        105,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 21,
+      "dataset": "VOCdevkit",
+      "file": "sot_VOCdevkit_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "ffe0c0a7a685af89c5074b3247d19d04d4096ef812c117dfc35fcf2c9a07a00f",
+      "shape": [
+        105,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 21,
+      "dataset": "VOCdevkit",
+      "file": "sot_VOCdevkit_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "67de3cabc18a2d3dbe253e6256132ef76042f7d44c4394acaca5d9f93857f4f0",
+      "shape": [
+        105,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 8,
+      "dataset": "uavid",
+      "file": "sot_uavid_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "e7f8e5822ef000ab40f92b46a368eafb7bc4e396fcc5bf4682cb0093b1c2d861",
+      "shape": [
+        40,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 8,
+      "dataset": "uavid",
+      "file": "sot_uavid_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "9b2b7cb258198ba21be6abdb7ce00ac3e309b6c30bc2619f63bd58f8720bf3dd",
+      "shape": [
+        40,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 8,
+      "dataset": "uavid",
+      "file": "sot_uavid_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "888aee720f9e3e72fbe30ca3b66bb0fead1b476b168477b902fa716c73b32027",
+      "shape": [
+        40,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 8,
+      "dataset": "uavid",
+      "file": "sot_uavid_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "52c4aa3736b7ba17ce6910513621a5d187ed04672080c4d0f888eb84574be480",
+      "shape": [
+        40,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 8,
+      "dataset": "uavid",
+      "file": "sot_uavid_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "fa79675050013e205481153baca3acf35ec42e8bfe0c612084bf4ebf0e517cd0",
+      "shape": [
+        40,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 5,
+      "dataset": "zerowaste",
+      "file": "sot_zerowaste_5prompts_0_cnextl_maskembed.pth",
+      "seed": 0,
+      "sha256": "114fbf86a1765845acd29e4563ced75502aeca2617f1ff367d5c40a4ac2ce43a",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 5,
+      "dataset": "zerowaste",
+      "file": "sot_zerowaste_5prompts_1_cnextl_maskembed.pth",
+      "seed": 1,
+      "sha256": "abc9a9e396e0727494134dfab1362876c4c234be56b3af9245c205f6fd8e8912",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 5,
+      "dataset": "zerowaste",
+      "file": "sot_zerowaste_5prompts_2_cnextl_maskembed.pth",
+      "seed": 2,
+      "sha256": "5c7053307204a651d96f130c04bf6bc9e544470145ea376e7806a19739008a5c",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 5,
+      "dataset": "zerowaste",
+      "file": "sot_zerowaste_5prompts_3_cnextl_maskembed.pth",
+      "seed": 3,
+      "sha256": "d462b59bca37ce5b54877e81cd37f97d3893c3939edf24e5d377fb8b9c71281a",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    },
+    {
+      "backbone": "cnextl",
+      "benchmark": "show_or_tell",
+      "classes": 5,
+      "dataset": "zerowaste",
+      "file": "sot_zerowaste_5prompts_4_cnextl_maskembed.pth",
+      "seed": 4,
+      "sha256": "e00723eb2767ff57d46a030c7f4212e7fc9b1bcfab68e6a32ab73227eff2b796",
+      "shape": [
+        25,
+        256
+      ],
+      "shots": 5
+    }
+  ],
+  "errors": [],
+  "expected_artifacts": 245,
+  "format_version": 1,
+  "validated_artifacts": 245
+}

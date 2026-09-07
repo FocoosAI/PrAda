@@ -1,0 +1,5 @@
+PrAda includes code derived from FC-CLIP by Bytedance Ltd. and/or its affiliates.
+FC-CLIP: https://github.com/bytedance/fc-clip
+
+Several FC-CLIP components are in turn derived from Detectron2 and Mask2Former.
+Their copyright and attribution notices are retained in the corresponding source files.

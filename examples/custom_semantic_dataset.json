@@ -1,0 +1,24 @@
+{
+  "format": "semantic",
+  "name": "MyDataset",
+  "dataset_root": "MyDataset",
+  "image_extension": "jpg",
+  "mask_extension": "png",
+  "ignore_label": 255,
+  "classes": [
+    {"id": 0, "name": "road", "color": [128, 64, 128]},
+    {"id": 1, "name": "car, automobile", "color": [0, 0, 142]}
+  ],
+  "train": {
+    "images": "train/images",
+    "masks": "train/masks"
+  },
+  "val": {
+    "images": "val/images",
+    "masks": "val/masks"
+  },
+  "support_csv": "support_{shots}shot_seed{seed}.csv",
+  "learning_rate": 0.008,
+  "max_iter": 500,
+  "batch_size": 8
+}

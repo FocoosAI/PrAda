@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+.pytest_cache/
+/output/
+/evaluation/
+/generated_prototypes/
+/internal_verification/
+/validation/
+/verification_outputs/
+/wandb/
+/matches.json
+/VALIDATION.md
+/actual_readme.md
+weights/*.pth
+!weights/README.md

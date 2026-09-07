@@ -1,0 +1,12 @@
+cython
+scipy
+shapely
+timm==1.0.14
+h5py
+submitit
+scikit-image
+opencv-python-headless
+open_clip_torch==2.24.0
+pycocotools
+cityscapesScripts
+git+https://github.com/cocodataset/panopticapi.git
